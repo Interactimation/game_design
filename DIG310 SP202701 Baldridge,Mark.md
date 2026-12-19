@@ -1,46 +1,74 @@
-# ABC123 Course Name
+# DIG310 Intro to Game Design
 
-**Semester:** ////\
-**Location:** ////\
-**Days/Times:** ////\
+**Semester:** Spring 2027\
+**Location:** Roessner 221\
+**Days/Times:** MFW 3-3:50 PM\
 **Instructor:** Mark Baldridge\
 **Email:** mbaldridge@albright.edu\
-**Student Hours:** //// —other times by appointment\
+**Student Hours:** Mon & Friday 10-11:40 AM, Wed. 11:30-12:20 PM —other times by appointment\
 **Office:** 345 Science Hall  
 
-> **PRO-TIP:** _When emailing about the course, use the above address and **always begin the "subject" line with the course name** -then clearly state your reason for writing_
+> **PRO-TIP:** _When emailing your instructor about this or any course, use the above address and **always begin the "subject" line with the course name** -then clearly state your reason for writing_
 
 ------
 
 ## Introduction
 
-> **From the catalog:** ////
+> **From the catalog:** This course introduces level design, continues work with game engines, examines concepts of playability and interactive storytelling. Mood and atmosphere will be emphasized and students should have a multilevel game competed by the end of the course.
 
-////Intro 3-6 Graphs
+This course will be arranged in to three areas of inquiry:
 
-## Semester Outline
+* **2D Games:** In this section, which begins the semester, we'll play with the _free for non-commercial use_ game engine, GameMaker before moving on to Godot, which is both free and open source\
+GameMaker only costs $100 (at this writing) if you want to move on to a commercial license, but Godot is an exceptional engine, developing rapidly, and its our sense that it's worth learning
 
-////Divide in thirds
+* **3D Games:** In this section, which rounds out the semester, We'll begin with Godot, and move on to Unity, the free for personal, non-commercial use engine, which only charges after earnings of $200,000\
+While Godot has greatly improved its 3D tools, we believe the commercial product Unity is a still a best-bet for learners in the current market
+
+* **Transmedia Games** Our inquiries here will take place throughout the semester, and constitute our Friday class sections\
+By "transmedia" we mean [games that cross boundaries of medium, technology etc. They may even break into real life!](https://henryjenkins.org/blog/2007/03/transmedia_storytelling_101.html)
+
+Our Friday sessions will be different from our Monday / Wednesday sessions in fundamental ways, in some sense _a course within the course_\
+Due to the nature of our intended products in this section, the utmost discretion is required when talking, outside the classroom, about what we're doing: _spoilers will spoil!_
 
 ## Goals and Objectives
 
+The intended goals of the course are to familiarize learners with a small handful of [game engines](https://www.arm.com/glossary/gaming-engines) (at the very least: GameMaker, Godot and Unity) in their application as 2D and 3D creative environments, while opening their thinking to games which spill out of engines, environments and _authorial control_, and even into the real world
+
 ### Instructional Goals
 
-////Three: What the course does to students
+1. Familiarize learners with the aesthetics, modalities and operations of 2D games
+2. Expand those values and operations into 3D environments
+3. Spill gaming out into multimodal, transmedia, and realities-spanning modes
 
 ### Learning Objectives
 
-////Three: Students Will
+1. Learners will create a collection of 2D elements and sketches and one viable 2D gaming "level"
+2. They will then go on to create a similar collection of 3D elements, sketches and at least one "level"
+3. Working as a group or within small groups, learners will, throughout the semester, engineer reality-touching or reality-embedded games, _and attempt to launch them_
 
 ## Projects
 
-In this course we will dip into the process at three points, each of these represents a Project
+Learners will create, in the first week of the course, a _digital portfolio_ which they can share with the instructor\
+These are generally google dive folders and if this is the medium the learner chooses, they must supply the instructor with [a specific kind of link](https://www.youtube.com/watch?v=-ZMBsB_Q0PA) before the end of the first Friday class period\
 
-* **PITCH** When you've pitched your rough ideas
+This portfolio must include three folders or sections:
 
-* **REFINEMENT** At some point you'lll be asked to share your ongoing work with the instructor
+2D, 3D, TM (or Transmedia) — these folders will be filled over the course of the semester with a collection of images, screen recordings, game engine projects and other documentation of the learner's work in the  three main areas of inquiry\
+To the question:\
+**"Should this go in the portfolio?"**\
+The answer is always:\
+**"Only if you wish me to evaluate it toward your grade!"**
 
-* **PRESENTATION** Wen you share your final product
+------
+
+<p style="font-size: 0.8em; margin-left: 20px">
+<b>NOTE:</b> If using some other platform (ftp or etc) here are the criteria:
+
+<p style="font-size: 0.7em; margin-left: 30px">
+• It must offer the instructor a direct link, with no sign-in or secondary permission necessary<br />
+• It must remain under the learner's control (not be tied to student status at Albright, for instance)<br />
+• Must be maintained in a manner similar to that described above<br />
+</p>
 
 ------
 
@@ -48,13 +76,8 @@ In this course we will dip into the process at three points, each of these repre
 
 All course work will be evaluated on the basis of a 100-point semester
 
-* **Tutorial Assignments**
-    * Each of these is calculated to lead to a particular Project
-    * The number of these may vary, but for each of the three sections, they will always total 10 points (if there are five Tutorial Assignments leasing up to _Abstractions_, each will be worth 2 points, etc)
-
 * **Three Projects**
-    * As described and named above
-    * Each worth a maximum of 20 points
+    * Each, as described above, is worth a maximum of 30 points
 
 * **The remaining 10 points are divided into:**
 
@@ -80,10 +103,10 @@ My evaluation scale looks like this:
 B- begins at 81  
 C- at 71  
 There are _no gradations_ of the D eval, but the range is 60-70**  
-I'm Happy to discuss my grading system, or any particular grade!  
+I'm always happy to discuss my grading system, _or any particular grade!_  
 
 ### Tracking Grades
-Grades will be posted to to the grade book after each Project comes to completion but it's the grades (Midterm and Final) posted on Self Service which are considered the student’s official grades
+Grades will be posted to to the grade book after each Project comes to completion but it's the grades (Midterm and Final) posted on Self Service which are considered the learner’s official grades
 
 ------
 
@@ -97,24 +120,24 @@ Grades will be posted to to the grade book after each Project comes to completio
 | 2. 01/18 |          |          |
 | 3. 01/25 |          |          |
 | 4. 02/01 |          |  |
-| 5. 02/08 |          | Monday, 8, Quality/Non election ends — Tuesday, 9, Last to Resolve Incomplete        |
-| 6. 02/15 |          |          |
-| 7. 02/22 |          | MIDTERMS |
+| 5. 02/08 |         | Monday, 8, Quality/Non election ends — Tuesday, 9, Last to Resolve Incomplete        |
+| 6. 02/15 |  **02/21:** 2D project closed, for grading         |          |
+| 7. 02/22 |  Show and Tell / Begin 3D game work        | MIDTERMS |
 | 8. 03/01 |          | SPRING BREAK, NO CLASS |
 | 9. 03/08 |          |  Wednesday, 10, Midterm Grades Due|
 |10. 03/15 |          |  | 
-|11. 03/22 |          | Friday, 26: No Classes         |
-|12. 03/29 |          |          |
-|13. 04/05 |          | Monday 05, Last day to withdraw with W |
-|14. 04/12 |          |  |
-|15. 04/19 |          | Friday, 23, LAST CLASS |
-|16. 04/26 |          | FINALS WEEK — Friday, 30, Baccalaureate — Saturday, 1, Commencement|
+|11. 03/22 |  | Friday, 26: No Classes         |
+|12. 03/29 |   **04/04:** 3D project closed, for grading       |          |
+|13. 04/05 |  Show and Tell / Prepare to deploy Transmedia game      | Monday 05, Last day to withdraw with W |
+|14. 04/12 | **04/18:** Last date to deploy Transmedia Game        |  |
+|15. 04/19 |  Show and Tell        | Friday, 23, LAST CLASS | 
+|16. 04/26 | Show and Tell         | FINALS WEEK — Friday, 30, Baccalaureate — Saturday, 1, Commencement|
 
 ### Later Dates
 
 Last Incomplete request: May 3\
 FINAL GRADES DUE: May 5\
 Last Q/Non@ Reversal: May 29\
-Last day to resolve "Incomplete": ////
+Last day to resolve "Incomplete": Sept. 21
 
 ------END------
